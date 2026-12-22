@@ -2,6 +2,6 @@
 -r common-requirements.in
 filelock==4.2.4
 torch==2.14.1
-transformers==5.20.2
+transformers==5.25.0
 scikit-optimize==0.10.2
 scikit-learn==1.9.1
